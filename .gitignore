@@ -21,7 +21,6 @@ dist-ssr/
 *.local
 
 # Environment files (very important)
-.env
 .env.*        # .env.local, .env.production, etc.
 .envrc
 .env.development.local
@@ -29,7 +28,6 @@ dist-ssr/
 .env.production.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea/
 *.suo
@@ -79,3 +77,4 @@ tsconfig.tsbuildinfo
 
 # Misc
 *.log.*
+config.bat
